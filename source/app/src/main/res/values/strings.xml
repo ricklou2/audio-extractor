@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AudioExtractor</string>
+    <string name="video_content_description">Video</string>
+    <string name="select_video_prompt">Select a video to extract audio</string>
+    <string name="select_video">Select video</string>
+    <string name="change_video">Change video</string>
+    <string name="output_format">Output format</string>
+    <string name="extracting_progress">Extracting %1$d%%</string>
+    <string name="start_extraction">Start extraction</string>
+    <string name="cancel_extraction">Cancel</string>
+    <string name="extraction_success">Extraction complete</string>
+    <string name="filename_no_extension">No extension needed</string>
+    <string name="filename_cannot_be_empty">Filename cannot be empty</string>
+    <string name="share">Share</string>
+    <string name="open_folder">Open folder</string>
+    <string name="open_audio_folder">Open audio folder</string>
+    <string name="error">Error</string>
+    <string name="extraction_failed">Extraction failed</string>
+    <string name="success">Success</string>
+    <string name="toast_saved_to_music">Saved to music folder</string>
+    <string name="toast_save_failed">Save failed: %1$s</string>
+    <string name="toast_cannot_open_folder">Cannot open folder</string>
+    <string name="share_audio_title">Share audio</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="audio_unavailable">Audio file cannot be played</string>
+    <string name="toast_share_file_missing">Shared file is missing or corrupted</string>
+    <string name="unknown_error">Unknown error</string>
+    <string name="video_thumbnail">Video thumbnail</string>
+    <string name="duration_label">Duration: %1$s</string>
+    <string name="audio_codec_label">Audio codec: %1$s</string>
+    <string name="file_size_label">Size: %1$s</string>
+    <string name="multi_select_unsupported">Multiple selection is not supported, please share a single video</string>
+    <string name="storage_permission_title">Storage permission required</string>
+    <string name="storage_permission_hint">Grant "All files access" to browse videos and save audio</string>
+    <string name="storage_permission_grant">Grant</string>
+    <string name="storage_permission_required">"All files access" permission is required to browse files and save audio</string>
+</resources>

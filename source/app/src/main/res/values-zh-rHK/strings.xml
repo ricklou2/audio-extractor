@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">音訊提取器</string>
+    <string name="video_content_description">影片</string>
+    <string name="select_video_prompt">請選擇需要提取音訊的影片</string>
+    <string name="select_video">選擇影片</string>
+    <string name="change_video">更換影片</string>
+    <string name="output_format">輸出格式</string>
+    <string name="extracting_progress">正在提取 %1$d%%</string>
+    <string name="start_extraction">開始提取音訊</string>
+    <string name="cancel_extraction">取消提取</string>
+    <string name="extraction_success">提取成功</string>
+    <string name="filename_no_extension">檔案名稱無需副檔名</string>
+    <string name="filename_cannot_be_empty">檔案名稱不能為空</string>
+    <string name="share">分享</string>
+    <string name="open_folder">開啟資料夾</string>
+    <string name="open_audio_folder">開啟音訊資料夾</string>
+    <string name="error">錯誤</string>
+    <string name="extraction_failed">提取失敗</string>
+    <string name="success">成功</string>
+    <string name="toast_saved_to_music">已儲存到音樂資料夾</string>
+    <string name="toast_save_failed">儲存失敗: %1$s</string>
+    <string name="toast_cannot_open_folder">無法開啟資料夾</string>
+    <string name="share_audio_title">分享音訊</string>
+    <string name="play">播放</string>
+    <string name="pause">暫停</string>
+    <string name="audio_unavailable">音訊檔案無法播放</string>
+    <string name="toast_share_file_missing">分享檔案不存在或已損毀</string>
+    <string name="unknown_error">未知錯誤</string>
+    <string name="video_thumbnail">影片縮圖</string>
+    <string name="duration_label">時長：%1$s</string>
+    <string name="audio_codec_label">音軌編碼：%1$s</string>
+    <string name="file_size_label">大小：%1$s</string>
+    <string name="multi_select_unsupported">暫不支援多選，請選擇單一影片匯入</string>
+    <string name="storage_permission_title">需要儲存權限</string>
+    <string name="storage_permission_hint">未授予「所有檔案存取」權限，無法瀏覽影片檔案並儲存音訊</string>
+    <string name="storage_permission_grant">前往授權</string>
+    <string name="storage_permission_required">需要「所有檔案存取」權限才能瀏覽檔案並儲存音訊</string>
+</resources>
